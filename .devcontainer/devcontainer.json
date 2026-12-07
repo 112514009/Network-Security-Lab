@@ -1,5 +1,5 @@
 {
-  "name": "networks security lab",
+  "name": "Java 8 Classroom Environment",
   "image": "https://microsoft.com",
   "features": {
     "ghcr.io/devcontainers/features/java:1": {
