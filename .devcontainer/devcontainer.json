@@ -1,0 +1,18 @@
+{
+  "name": "networks security lab",
+  "image": "https://microsoft.com",
+  "features": {
+    "ghcr.io/devcontainers/features/java:1": {
+      "version": "8",
+      "jdkDistro": "tem"
+    }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "vscjava.vscode-java-pack",
+        "GitHub.vscode-pull-request-github"
+      ]
+    }
+  }
+}
