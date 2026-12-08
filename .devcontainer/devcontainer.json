@@ -1,6 +1,6 @@
 {
   "name": "Java 8 Classroom Environment",
-  "image": "https://microsoft.com",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
   "features": {
     "ghcr.io/devcontainers/features/java:1": {
       "version": "8",
